@@ -1,5 +1,4 @@
-# CatMart Storefront - SBA 320H React Web Application
-
+# CatMart Storefront 
 A portfolio-ready Amazon-style shopping app for cat food products.
 
 ## Live Site
